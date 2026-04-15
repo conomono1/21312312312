@@ -1,0 +1,22 @@
+window.CUSTOMER_DB = {
+  "고객_01": {"net_asset":1950000000,"loan_balance":850000000,"credit_holdings":[{"stock":"셀트리온"},{"stock":"기아"}]},
+  "고객_02": {"net_asset":1250000,"loan_balance":0,"credit_holdings":[]},
+  "고객_03": {"net_asset":480000000,"loan_balance":120000000,"credit_holdings":[{"stock":"HLB"}]},
+  "고객_04": {"net_asset":25000000,"loan_balance":5000000,"credit_holdings":[{"stock":"삼성중공업"}]},
+  "고객_05": {"net_asset":1200000000,"loan_balance":400000000,"credit_holdings":[{"stock":"메리츠금융지주"}]},
+  "고객_06": {"net_asset":8500000,"loan_balance":0,"credit_holdings":[]},
+  "고객_07": {"net_asset":650000000,"loan_balance":250000000,"credit_holdings":[{"stock":"에코프로비엠"}]},
+  "고객_08": {"net_asset":3200000,"loan_balance":1000000,"credit_holdings":[{"stock":"현대로템"}]},
+  "고객_09": {"net_asset":1580000000,"loan_balance":620000000,"credit_holdings":[{"stock":"엔켐"}]},
+  "고객_10": {"net_asset":12000000,"loan_balance":0,"credit_holdings":[]},
+  "고객_11": {"net_asset":2000000000,"loan_balance":1000000000,"credit_holdings":[{"stock":"삼성물산"},{"stock":"SK"}]},
+  "고객_12": {"net_asset":1500000,"loan_balance":0,"credit_holdings":[]},
+  "고객_13": {"net_asset":420000000,"loan_balance":150000000,"credit_holdings":[{"stock":"한화에어로스페이스"}]},
+  "고객_14": {"net_asset":88000000,"loan_balance":20000000,"credit_holdings":[{"stock":"HPSP"}]},
+  "고객_15": {"net_asset":210000000,"loan_balance":0,"credit_holdings":[]},
+  "고객_16": {"net_asset":5500000,"loan_balance":1500000,"credit_holdings":[{"stock":"카카오페이"}]},
+  "고객_17": {"net_asset":1150000000,"loan_balance":450000000,"credit_holdings":[{"stock":"포스코퓨처엠"}]},
+  "고객_18": {"net_asset":35000000,"loan_balance":8000000,"credit_holdings":[{"stock":"삼성카드"}]},
+  "고객_19": {"net_asset":9500000,"loan_balance":0,"credit_holdings":[]},
+  "고객_20": {"net_asset":1420000000,"loan_balance":550000000,"credit_holdings":[{"stock":"현대차"},{"stock":"기아"}]}
+};
